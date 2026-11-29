@@ -285,6 +285,16 @@ export const CATEGORY_SEO: Record<string, CategorySeo> = {
           'Pick a solid or lightly printed mulmul for daily wear and office, and one with a woven or printed border for occasions. Because the fabric is fine, wear a petticoat close to the saree colour and pleat it neatly. A little starch makes the drape crisper if you prefer that look.',
       },
       {
+        heading: 'Mulmul, cotton and mul-modal: what is the difference?',
+        body:
+          'Mulmul is woven from finer yarn than regular handloom cotton, so it is lighter, softer and more fluid. Regular handloom cotton is a little thicker and crisper. You may also see mul-modal, which blends mulmul with modal for a slightly silkier fall. The product page always lists the exact fabric, so check it before you order.',
+      },
+      {
+        heading: 'Plain, printed and block-print mulmul',
+        body:
+          'Plain mulmul in shades such as maroon, black, green and mustard is the easiest to style and repeat, and it looks lovely with a contrast blouse. Printed and Bagru block-print mulmul adds pattern without adding weight. Some of our mulmul sarees come with a blouse piece and some do not, and the product title and page make this clear.',
+      },
+      {
         heading: 'Caring for mulmul',
         body:
           'Mulmul is delicate, so wash it gently by hand or on a soft cycle in cold water with a mild detergent. Dry it in the shade and iron on a low to medium setting. Treated well, it keeps its softness for years.',
@@ -310,6 +320,16 @@ export const CATEGORY_SEO: Record<string, CategorySeo> = {
         question: 'How do I wash and iron a mulmul saree?',
         answer:
           'Wash gently by hand or on a soft cycle in cold water, dry in the shade, and iron on a low to medium setting while slightly damp.',
+      },
+      {
+        question: 'Does a mulmul saree come with a blouse piece?',
+        answer:
+          'It depends on the saree. Some include a blouse piece and some do not. The product title and the product page say clearly whether a blouse piece is included.',
+      },
+      {
+        question: 'Will a mulmul saree shrink or fade in the wash?',
+        answer:
+          'Cotton can soften and shrink a little on the first wash, and deep colours may release some dye. Wash a new mulmul saree separately in cold water with a mild detergent and dry it in the shade.',
       },
       {
         question: 'What is the difference between mulmul and regular cotton sarees?',
@@ -499,39 +519,74 @@ export const CATEGORY_SEO: Record<string, CategorySeo> = {
   },
 
   'begampuri-saree': {
-    title: 'Begampuri Sarees Online – Handloom Begumpuri Cotton Sarees',
+    title: 'Begumpuri Sarees Online – Handloom Begampuri Cotton',
     description:
-      'Shop handloom begampuri (begumpuri) sarees online. Soft Bengal cotton sarees with woven designs, direct from weavers. Free delivery and easy returns.',
-    h1: 'Begampuri Sarees (Begumpuri Cotton)',
+      'Shop handloom begumpuri (begampuri) cotton sarees online. Soft Bengal weave with contrast borders, direct from weavers. Free delivery and easy returns.',
+    h1: 'Begumpuri Sarees (Begampuri Cotton)',
     intro:
-      'Begampuri, also written begumpuri, is a traditional Bengal handloom cotton saree known for its soft feel and comfortable weight. These begampuri sarees are easy to drape and stay comfortable through a long day, which is why they suit daily wear as well as small gatherings.',
+      'Begumpuri, also written begampuri, is a traditional Bengal handloom cotton saree known for its light, soft feel and simple woven borders. It is easy to drape, comfortable through a long day and gentle on warm weather, which is why it suits office, travel, daily wear and small gatherings. Browse our begumpuri collection, sourced directly from weavers, and check each product page for the fabric, length and blouse details.',
     sections: [
       {
-        heading: 'About begampuri sarees',
+        heading: 'What is a begumpuri saree?',
         body:
-          'Begampuri, also written begumpuri, is a traditional Bengal handloom cotton saree. It is known for its soft feel, comfortable weight and woven designs, which makes it a good choice for daily wear and small gatherings.',
+          'The begumpuri saree takes its name from Begumpur in the Hooghly district of West Bengal, a handloom weaving area. It is a cotton saree with a light, softly woven body, usually finished with a contrast border and pallu. Simple stripes, checks and small temple-style motifs are common, and the overall look is understated rather than heavy.',
       },
       {
-        heading: 'Wearing and caring for begampuri',
+        heading: 'How a begumpuri saree is woven',
         body:
-          'These sarees are easy to drape and stay comfortable through the day. Wash in cold water with a mild detergent, dry in the shade and iron on the cotton setting.',
+          'Traditionally the saree is woven by hand on a pit loom or frame loom, using fine cotton yarn. The border and pallu are woven into the cloth rather than printed on it, so the pattern looks the same on both sides. Because every piece is made by hand, tiny differences in weave and shade from one saree to the next are natural and are part of what makes handloom special.',
+      },
+      {
+        heading: 'How to tell an original begumpuri from a look-alike',
+        body:
+          'A real handloom begumpuri feels soft and light, with a slightly crisp hand that relaxes after the first wash. Look for borders and stripes that are woven into the fabric, and expect small, natural irregularities. Be careful with a very sheer, shiny or perfectly uniform saree sold at a very low price, since it is likely to be machine-made. Always read the fabric details on the product page so you know exactly what you are buying.',
+      },
+      {
+        heading: 'Begumpuri vs tant: what is the difference?',
+        body:
+          'Both are Bengal cotton sarees. Tant is usually crisper and a little heavier, with a firm fall, while begumpuri is softer and lighter and drapes more fluidly. If you want a saree that feels airy and easy to wear for long hours, begumpuri is a good choice. If you like a crisp, starched look, tant is worth a look too.',
+      },
+      {
+        heading: 'Styling a begumpuri saree',
+        body:
+          'For office, pair a plain or striped begumpuri with a simple matching blouse and minimal jewellery. For a puja or family gathering, choose a contrast blouse and add oxidised or silver jewellery. If you like sharper pleats, a light starch helps the pleats hold, and a belt keeps the drape neat during travel.',
+      },
+      {
+        heading: 'Caring for your begumpuri saree',
+        body:
+          'Wash a new begumpuri separately the first time in cold water with a mild detergent, and dry it in the shade. Iron it on the cotton setting while slightly damp. Store it folded in a clean cotton cloth, away from damp corners, and the saree will keep getting softer with every wash.',
       },
     ],
     faqs: [
       {
-        question: 'What is a begampuri saree?',
+        question: 'What is a begumpuri saree?',
         answer:
-          'Begampuri is a Bengal handloom cotton saree, soft and light, often with woven designs and a clean border. It is also spelled begumpuri.',
+          'Begumpuri (also spelled begampuri) is a Bengal handloom cotton saree from the Begumpur area of Hooghly. It is light and soft, usually with a contrast border and simple woven stripes or motifs.',
       },
       {
-        question: 'Is a begampuri saree good for daily wear?',
+        question: 'What is the difference between begumpuri and tant sarees?',
         answer:
-          'Yes. It is soft, breathable and easy to wash, so it works well for daily wear and office.',
+          'Tant is typically crisper and slightly heavier, while begumpuri is softer, lighter and more fluid. Both are Bengal cotton sarees and both are comfortable for daily wear.',
       },
       {
-        question: 'How do I care for a begampuri saree?',
+        question: 'How can I identify an original handloom begumpuri saree?',
         answer:
-          'Wash in cold water with a mild detergent, dry in the shade and iron on the cotton setting. Wash bright colours separately.',
+          'Check that the borders and stripes are woven in, not printed, and that the cloth feels soft and light with small natural irregularities. Very sheer, shiny or perfectly uniform sarees at a very low price are usually machine-made. Read the fabric details on the product page before you order.',
+      },
+      {
+        question: 'Is a begumpuri saree good for daily wear and office?',
+        answer:
+          'Yes. It is breathable, light and easy to wash, so it works well for daily wear, office and travel.',
+      },
+      {
+        question: 'Does a begumpuri saree need starching?',
+        answer:
+          'It is not necessary. Begumpuri is soft by nature. A light starch is optional if you prefer crisper pleats.',
+      },
+      {
+        question: 'How do I wash a begumpuri saree?',
+        answer:
+          'Wash it separately the first time in cold water with a mild detergent, dry it in the shade and iron it on the cotton setting while slightly damp.',
       },
       {
         question: 'Will the saree look exactly like the photo?',
@@ -547,8 +602,11 @@ export const CATEGORY_SEO: Record<string, CategorySeo> = {
     links: [
       { label: 'Handloom sarees', kind: 'category', slug: 'handloom-saree' },
       { label: 'Tant sarees', kind: 'category', slug: 'tant-saree' },
+      { label: 'Jamdani sarees', kind: 'category', slug: 'jamdani-saree' },
       { label: 'Cotton sarees for women', kind: 'category', slug: 'cotton-saree' },
+      { label: 'Mulmul sarees', kind: 'category', slug: 'mulmul-saree' },
       { label: 'Plain sarees', kind: 'category', slug: 'plain-saree' },
+      { label: 'Sarees under 1000', kind: 'tag', slug: 'saree-under-1000' },
       { label: 'All sarees', kind: 'category', slug: 'sarees' },
     ],
   },
