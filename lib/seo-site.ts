@@ -4,15 +4,15 @@
 export const BRAND_NAME = 'Suti Saree';
 
 /** Other spellings people use; emitted as Organization/WebSite alternateName. */
-export const BRAND_ALTERNATE_NAMES = ['Sutisaree', 'sutisaree.com'];
+export const BRAND_ALTERNATE_NAMES = ['Sutisaree', 'sutisaree.com', 'Suti Sari', 'Suti Sarees'];
 
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.sutisaree.com').replace(/\/$/, '');
 
 /** Home page <title> must START with the brand ("suti saree" brand query). */
-export const HOME_TITLE = `${BRAND_NAME} | Pure Cotton, Mulmul & Handloom Sarees Online`;
+export const HOME_TITLE = `${BRAND_NAME} | Pure Cotton, Mul Cotton & Handloom Sarees Online`;
 
 export const HOME_DESCRIPTION =
-  'Buy pure cotton, mulmul and handloom sarees online from Suti Saree. Soft, breathable sarees direct from weavers across India. Free delivery and easy returns.';
+  'Buy suti (সুতি / सूती) cotton sarees online from Suti Saree: pure cotton, mul cotton and handloom sarees direct from weavers. Free delivery, easy returns.';
 
 /**
  * Social profiles for Organization.sameAs. The live values come from

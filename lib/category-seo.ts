@@ -130,6 +130,21 @@ export const CATEGORY_SEO: Record<string, CategorySeo> = {
           'Darker shades such as navy, maroon, wine and bottle green are practical for daily wear because they are easy to repeat and do not show marks easily. Lighter shades suit summer days.',
       },
       {
+        question: 'What is a suti (সুতি / सूती) saree?',
+        answer:
+          'Suti is the Bengali word for cotton, and सूती is the Hindi word. A suti saree is simply a cotton saree: light, breathable and easy to wear every day. Our suti collection includes plain, handloom, mulmul and cotton silk styles.',
+      },
+      {
+        question: 'সুতি শাড়ি কী?',
+        answer:
+          'সুতি শাড়ি হলো সুতির কাপড়ে তৈরি হালকা ও আরামদায়ক শাড়ি, যা প্রতিদিন পরার জন্য এবং গরমের জন্য উপযুক্ত। আমাদের সংগ্রহে প্লেন, তাঁতের, মলমল ও কটন সিল্ক সুতি শাড়ি পাওয়া যায়।',
+      },
+      {
+        question: 'सूती साड़ी क्या होती है?',
+        answer:
+          'सूती साड़ी कपास (कॉटन) के धागों से बनी हल्की और आरामदायक साड़ी होती है, जो रोज़ पहनने और गर्मियों के लिए अच्छी रहती है। हमारे कलेक्शन में प्लेन, हैंडलूम, मलमल और कॉटन सिल्क सूती साड़ियाँ मिलती हैं।',
+      },
+      {
         question: 'Do you offer free delivery and returns on cotton sarees?',
         answer:
           'Yes, we offer free delivery across India and easy returns. The full terms are listed on our Returns & Exchange page.',
@@ -208,7 +223,7 @@ export const CATEGORY_SEO: Record<string, CategorySeo> = {
   'plain-saree': {
     title: 'Buy Plain Sarees Online – Plain Cotton for Women',
     description:
-      'Shop plain sarees for women: single-colour cotton and cotton silk sarees in maroon, navy, green and more. Direct from weavers. Free delivery.',
+      'Shop plain cotton sarees for women: single-colour cotton and cotton silk sarees in maroon, navy, green, white and more. Direct from weavers. Free delivery.',
     h1: 'Plain Sarees for Women',
     intro:
       'A good plain saree is the most useful piece in a wardrobe. These single-colour cotton and cotton silk sarees look elegant on their own and let you play with blouses, jewellery and dupattas. Pick a classic shade for office, or a bold one with a contrast blouse for a festive look.',
@@ -267,12 +282,12 @@ export const CATEGORY_SEO: Record<string, CategorySeo> = {
   },
 
   'mulmul-saree': {
-    title: 'Mulmul Cotton Sarees Online – Soft & Light',
+    title: 'Mul Cotton Sarees Online – Soft Mulmul Cotton',
     description:
-      'Buy soft mulmul cotton sarees online. Lightweight, breathable handloom mulmul for summer, office and daily wear, direct from weavers. Free delivery.',
-    h1: 'Mulmul Cotton Sarees',
+      'Buy soft mul cotton sarees online. Lightweight, breathable handloom mulmul (malmal) for summer, office and daily wear, direct from weavers. Free delivery.',
+    h1: 'Mul Cotton Sarees (Mulmul)',
     intro:
-      'Mulmul is a very fine, soft cotton that feels almost weightless on the skin. These handloom mulmul sarees drape easily, stay cool in hot and humid weather and are gentle for all-day wear, whether you are heading to office, a puja or a family function.',
+      'Mul cotton, also written mulmul or malmal, is a very fine, soft cotton that feels almost weightless on the skin. These handloom mul cotton sarees drape easily, stay cool in hot and humid weather and are gentle for all-day wear, whether you are heading to office, a puja or a family function.',
     sections: [
       {
         heading: 'Why women love mulmul sarees',
@@ -301,6 +316,21 @@ export const CATEGORY_SEO: Record<string, CategorySeo> = {
       },
     ],
     faqs: [
+      {
+        question: 'What is a mul cotton saree?',
+        answer:
+          'A mul cotton saree is the same as a mulmul or malmal saree: a saree made from very fine, soft cotton that is light, airy and comfortable in warm weather.',
+      },
+      {
+        question: 'What does 120 count mean in a mul cotton saree?',
+        answer:
+          'Count describes how fine the cotton yarn is. A higher count such as 120 generally means finer yarn and a softer, lighter cloth. Please check the fabric details on the product page for the exact count of each saree.',
+      },
+      {
+        question: 'मलमल कॉटन साड़ी क्या होती है?',
+        answer:
+          'मलमल कॉटन साड़ी बहुत बारीक और मुलायम सूती धागों से बनी हल्की साड़ी होती है। यह गर्मी और रोज़ के पहनावे के लिए आरामदायक रहती है। इसे मल कॉटन या मलमल साड़ी भी कहते हैं।',
+      },
       {
         question: 'What is a mulmul saree?',
         answer:
