@@ -64,6 +64,25 @@ async function resolveSeoTarget(slug: string) {
   return { product: variantResult.product, variant: variantResult.variant };
 }
 
+// "Maroon Plain Cotton Saree ( Model Blouse Not Included )" -> "Maroon Plain Cotton Saree (Model Blouse Not Included)".
+// Only used for <title>/<meta>; the product name on the page itself is not touched.
+function tidyProductName(name: string): string {
+  return (name || '')
+    .replace(/\(\s+/g, '(')
+    .replace(/\s+\)/g, ')')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+// Cut to ~155 characters on a word boundary (Google shows roughly 150-160).
+function trimMetaDescription(text: string, max = 155): string {
+  const clean = (text || '').replace(/\s+/g, ' ').trim();
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max - 1);
+  const lastSpace = cut.lastIndexOf(' ');
+  return `${(lastSpace > 100 ? cut.slice(0, lastSpace) : cut).replace(/[\s,;:.\-–]+$/, '')}…`;
+}
+
 export async function buildProductMetadata(slug: string): Promise<Metadata> {
   const resolved = await resolveSeoTarget(slug);
 
@@ -103,12 +122,22 @@ export async function buildProductMetadata(slug: string): Promise<Metadata> {
       })
     : null;
 
-  const title = variant?.meta_title || variantSeoFallback?.metaTitle || `${displayName} | Sutisaree`;
-  const description =
-    variant?.meta_description ||
-    variantSeoFallback?.metaDescription ||
-    descriptionToPlainText(product.description) ||
-    `Buy ${displayName} - ${product.fabric} from ${product.origin}. Handwoven ethnic wear from Sutisaree.`;
+  const title =
+    variant?.meta_title || variantSeoFallback?.metaTitle || `${tidyProductName(displayName)} | Sutisaree`;
+  // Base-product description: keep the product's own text, but cut it to a search-snippet length so
+  // Google does not truncate it mid-sentence. Very short / empty descriptions get a clear, price-led
+  // fallback (price, fabric, free delivery, easy returns) that gives shoppers a reason to click.
+  const plainDescription = descriptionToPlainText(product.description);
+  const priceText = typeof product.price === 'number' && product.price > 0 ? ` from ₹${product.price}` : '';
+  const baseDescription =
+    plainDescription.length >= 70
+      ? trimMetaDescription(plainDescription)
+      : trimMetaDescription(
+          `Buy ${tidyProductName(displayName)} online${priceText}. ${product.fabric || 'Handwoven'} from ${
+            product.origin || 'India'
+          }. Free delivery across India and easy returns – Sutisaree.`,
+        );
+  const description = variant?.meta_description || variantSeoFallback?.metaDescription || baseDescription;
   // Colour variants (/product/<variant-slug>/) stay reachable for shoppers, but the OLD
   // WooCommerce site had ONE indexed URL per product (variations never had their own page,
   // and were never in the sitemap). So a variant's canonical points to its PARENT product.
