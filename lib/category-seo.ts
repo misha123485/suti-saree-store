@@ -83,6 +83,11 @@ export const CATEGORY_SEO: Record<string, CategorySeo> = {
           'Handloom cotton is woven by hand, so it has a slightly textured, natural feel and small variations that machine-made fabric does not. Mulmul (also written malmal) is a very fine, airy cotton that suits hot weather. Tant and begampuri are traditional Bengal cottons with a crisp, comfortable fall. Cotton silk blends add a soft sheen for festive days while staying lighter than pure silk.',
       },
       {
+        heading: 'Popular colours and styles in cotton sarees',
+        body:
+          'Plain cotton sarees in maroon, wine, navy, bottle green and rama green are our most browsed shades, and they pair easily with a contrast blouse. If you prefer a simple everyday look, choose a single-colour saree with a small border. For a festive feel, pick a cotton silk saree with a woven border or sequin work. You can also shop by budget, for example cotton sarees under 500 or under 1000.',
+      },
+      {
         heading: 'Caring for your cotton saree',
         body:
           'Wash a new cotton saree separately the first time, in cold water with a mild detergent, and dry it in the shade so the colour stays fresh. Iron it on the cotton setting while it is slightly damp. With this simple routine a handloom cotton saree gets softer with every wash.',
@@ -113,6 +118,16 @@ export const CATEGORY_SEO: Record<string, CategorySeo> = {
         question: 'Does a cotton saree come with a blouse piece?',
         answer:
           'It depends on the saree. The product page tells you whether a blouse piece is included, along with the length and fabric, so please check it before you order.',
+      },
+      {
+        question: 'What is the difference between cotton and cotton silk sarees?',
+        answer:
+          'A cotton saree is made fully of cotton and is the most breathable choice for daily wear. A cotton silk saree blends cotton with silk threads, so it has a soft sheen and a richer fall for festivals and functions while staying lighter than pure silk.',
+      },
+      {
+        question: 'Which cotton saree colours are best for daily wear?',
+        answer:
+          'Darker shades such as navy, maroon, wine and bottle green are practical for daily wear because they are easy to repeat and do not show marks easily. Lighter shades suit summer days.',
       },
       {
         question: 'Do you offer free delivery and returns on cotton sarees?',
@@ -808,7 +823,56 @@ export const CATEGORY_SEO: Record<string, CategorySeo> = {
     description:
       'Shop winter sarees for women online: comfortable sarees for the cold season from Suti Saree. Direct from weavers across India. Free delivery and easy returns.',
     h1: 'Winter Sarees for Women',
-    sections: [],
+    intro:
+      'Winter is wedding and festival season, and a saree should keep you comfortable as well as look good. This collection brings together sarees that suit cooler weather, in richer shades and fuller weaves, sourced directly from weaver families across India. Browse by colour and fabric, then check the product page for the exact fabric and length.',
+    sections: [
+      {
+        heading: 'How to choose a saree for winter',
+        body:
+          'In cold weather, look for a firmer, mid-weight weave that feels cosy rather than very sheer. Cotton silk and thicker handloom cotton are easy to wear and drape well, and deeper shades such as maroon, wine, bottle green, navy and mustard suit the season. Always read the fabric details on the product page so you know exactly what you are buying.',
+      },
+      {
+        heading: 'Styling a saree in the cold',
+        body:
+          'Pair your saree with a full-sleeve or elbow-length blouse, and add a shawl, stole or a light jacket for evenings. A contrast blouse in a rich colour such as gold, mustard or maroon lifts a plain saree for winter weddings and pujas. Dark shades also hide the odd crease from travel, which helps during the busy season.',
+      },
+      {
+        heading: 'Caring for winter sarees',
+        body:
+          'Wash a new saree separately the first time, in cold water with a mild detergent, and dry it in the shade. Iron it on a low setting while slightly damp. Store sarees folded in a clean cotton cloth, away from damp corners, so they stay fresh through the season.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which saree fabric is best for winter?',
+        answer:
+          'Cotton silk and thicker handloom cotton are comfortable choices for winter. They have a fuller fall than very light fabrics. The product page lists the exact fabric of each saree, so please check it before you order.',
+      },
+      {
+        question: 'Which colours suit a winter saree?',
+        answer:
+          'Rich, deeper shades such as maroon, wine, bottle green, navy, mustard and rust are popular for winter weddings and festivals.',
+      },
+      {
+        question: 'How do I stay warm while wearing a saree?',
+        answer:
+          'Wear a full-sleeve or elbow-length blouse and add a shawl, stole or jacket. Many women also wear a thin thermal layer under the blouse on very cold days.',
+      },
+      {
+        question: 'Do you offer free delivery and returns on winter sarees?',
+        answer:
+          'Yes, we offer free delivery across India and easy returns. The full terms are listed on our Returns & Exchange page.',
+      },
+    ],
+    links: [
+      { label: 'Cotton sarees for women', kind: 'category', slug: 'cotton-saree' },
+      { label: 'Silk sarees', kind: 'category', slug: 'silk-sarees-saree' },
+      { label: 'Handloom sarees', kind: 'category', slug: 'handloom-saree' },
+      { label: 'Wedding sarees', kind: 'category', slug: 'wedding-sarees' },
+      { label: 'Pooja sarees', kind: 'category', slug: 'pooja-sarees' },
+      { label: 'Festive sarees', kind: 'category', slug: 'festive-sarees' },
+      { label: 'Plain sarees', kind: 'category', slug: 'plain-saree' },
+    ],
   },
 
   'under-499-saree': {

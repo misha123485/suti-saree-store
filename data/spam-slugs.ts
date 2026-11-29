@@ -6,6 +6,8 @@
  * Pattern rules live in lib/spam-410.ts. Edit this list only to ADD slugs.
  */
 export const SPAM_SLUGS: readonly string[] = [
+  // Spanish spam page that spam backlinks point to (added Nov 2026)
+  'descubre-la-innovaciion-analisis-de-la-oferta-de',
   'bdm-casino-comment-la-protection-des-joueurs-est-assuree',
   'bruno-casino-une-escapade-ludique-en-ligne',
   'casino-peaches-et-la-securite-des-donnees-ce-quil-faut-savoir',

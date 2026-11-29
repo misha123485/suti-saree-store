@@ -127,6 +127,6 @@ export const config = {
     // 1) anything under /blog/<slug>  2) root-level /<slug> that looks like the old casino spam.
     // The root pattern is a coarse pre-filter so normal pages never run middleware.
     '/blog/:slug/:rest*',
-    '/:slug([^/]*(?:casino|slot|bet|bdm|wazamba|vulkan|jackpot|poker|roulette|blackjack|gambling|gransino|gratorama|turbowins|test-post)[^/]*)/:rest*',
+    '/:slug([^/]*(?:casino|slot|bet|bdm|wazamba|vulkan|jackpot|poker|roulette|blackjack|gambling|gransino|gratorama|turbowins|test-post|descubre-la-innovaciion)[^/]*)/:rest*',
   ],
 };
