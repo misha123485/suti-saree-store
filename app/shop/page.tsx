@@ -58,6 +58,12 @@ export async function generateMetadata({
   const page = parsePage(searchParams?.page);
   const url = `${SITE_URL}${shopPagePath(page)}`;
   const title = page > 1 ? `${SHOP_META_TITLE} - Page ${page}` : SHOP_META_TITLE;
+  // Old WooCommerce-style filter / sort URLs (?filter_color=..., ?query_type_color=..., ?orderby=...)
+  // are near-duplicates of /shop/. Keep them crawlable (follow) but out of the index.
+  const isFilterVariant = Object.keys(searchParams || {}).some(
+    (k) => k.startsWith('filter_') || k.startsWith('query_type_') || k === 'orderby',
+  );
+  const indexable = !isFilterVariant;
   return {
     title,
     description: SHOP_DESCRIPTION,
@@ -71,9 +77,9 @@ export async function generateMetadata({
     },
     twitter: { card: 'summary_large_image', title: `${title} | Sutisaree`, description: SHOP_DESCRIPTION },
     robots: {
-      index: true,
+      index: indexable,
       follow: true,
-      googleBot: { index: true, follow: true, 'max-image-preview': 'large' },
+      googleBot: { index: indexable, follow: true, 'max-image-preview': 'large' },
     },
   };
 }

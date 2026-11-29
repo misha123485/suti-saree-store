@@ -9,6 +9,15 @@ const nextConfig = {
   // Redirects run before rewrites below.
   async redirects() {
     return [
+      // The default Vercel domain must not serve a second copy of the site to Google.
+      // Only that exact host is redirected (preview deployments have other hostnames) and /api is
+      // excluded so payment/webhook callbacks are never redirected.
+      {
+        source: '/:path((?!api(?:/|$)).*)',
+        has: [{ type: 'host', value: 'suti-saree-store.vercel.app' }],
+        destination: 'https://www.sutisaree.com/:path',
+        permanent: true,
+      },
       // Google Shopping "Checkout" button (Merchant Center -> Checkout settings):
       //   /checkout/?add-to-cart={id}&quantity=1  ->  /checkout-link/{id}/  (adds that exact item, then opens checkout)
       // `quantity` rides along automatically (redirects keep the query string).

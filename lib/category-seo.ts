@@ -65,7 +65,7 @@ export const CATEGORY_SLUG_ALIASES: Record<string, string> = {
 
 export const CATEGORY_SEO: Record<string, CategorySeo> = {
   'cotton-saree': {
-    title: 'Cotton Sarees for Women – Pure Handloom Cotton',
+    title: 'Buy Cotton Sarees for Women Online – Pure Cotton',
     description:
       'Shop pure cotton sarees for women: soft handloom and mulmul cotton for office, daily wear and pujas. Direct from weavers. Free delivery, easy returns.',
     h1: 'Cotton Sarees for Women',
@@ -191,7 +191,7 @@ export const CATEGORY_SEO: Record<string, CategorySeo> = {
   },
 
   'plain-saree': {
-    title: 'Plain Sarees for Women – Cotton & Cotton Silk',
+    title: 'Buy Plain Sarees Online – Plain Cotton for Women',
     description:
       'Shop plain sarees for women: single-colour cotton and cotton silk sarees in maroon, navy, green and more. Direct from weavers. Free delivery.',
     h1: 'Plain Sarees for Women',
@@ -801,6 +801,14 @@ export const CATEGORY_SEO: Record<string, CategorySeo> = {
       { label: 'Tant sarees', kind: 'category', slug: 'tant-saree' },
       { label: 'All sarees', kind: 'category', slug: 'sarees' },
     ],
+  },
+
+  'winter-saree': {
+    title: 'Winter Sarees for Women Online – Warm Sarees',
+    description:
+      'Shop winter sarees for women online: comfortable sarees for the cold season from Suti Saree. Direct from weavers across India. Free delivery and easy returns.',
+    h1: 'Winter Sarees for Women',
+    sections: [],
   },
 
   'under-499-saree': {
