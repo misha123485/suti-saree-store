@@ -1,14 +1,11 @@
-SAB CHANGES (14 files) - zip ko project folder me extract karke "Replace" karo, phir:
-  git add .
-  git commit -m "SEO: real 404, redirects, category links, thin-tag noindex"
-  git push
-
-1) product-page-body.tsx   : missing product -> real 404, DB retry, category URL pass-through
-2) next.config.js          : 301  /blog/page/N/ -> /blog/ ,  /product-tag/x/feed/ -> tag ,  /2026/09/ -> /blog/
-3) Category links          : footer, home (Lehenga), product page label, related "view all"
-                             ab asli category page par jaate hain (fallback: purana /shop?category=)
-                             (lib/category-href.ts, lib/use-category-href.ts - NEW)
-4) Filter links nofollow   : shop circles, Filters button, price chips (UI jaisa tha waisa hi)
-5) Thin tags               : tag me 3 se kam products -> noindex + sitemap se bahar
-                             (lib/tag-index.ts - NEW; number badalna ho to MIN_INDEXABLE_TAG_PRODUCTS)
-Koi existing URL/slug change nahi hota.
+Is zip mein 3 files hain (folder structure same hai).
+1) Zip ko extract karo.
+2) 3 files ko apne project folder (C:\Users\bapan\suti-saree-store) mein same jagah paste karke Replace karo:
+   - app\shop\page.tsx
+   - lib\category-seo.ts
+   - next.config.js
+3) Command Prompt mein, project folder ke andar:
+   git status
+   git add app/shop/page.tsx lib/category-seo.ts next.config.js
+   git commit -m "SEO: category titles, noindex shop filter URLs, redirect vercel.app to www"
+   git push
