@@ -113,20 +113,24 @@ function ProfitBadge({ order, className = '' }: { order: SupplierUiOrder; classN
   );
 }
 
-function ProfitBreakdown({ p }: { p: SupplierProfit }) {
+function ProfitBreakdown({ p, hasCost }: { p: SupplierProfit; hasCost: boolean }) {
   const row = (label: string, val: string, cls = '') => (
     <div className={`flex items-center justify-between ${cls}`}><span>{label}</span><span className="tabular-nums">{val}</span></div>
   );
   return (
     <div className="space-y-1 rounded-lg border border-border/60 bg-muted/40 p-3 text-xs">
       {row('Order price', inr(p.orderPrice), 'font-medium')}
-      {row('− Cost price', inr(p.costPrice), 'text-muted-foreground')}
+      {row('− Cost price', hasCost ? inr(p.costPrice) : 'daalna baaki', 'text-muted-foreground')}
       {row(`− Shipping (${p.isCod ? 'COD' : 'Prepaid'})`, inr(p.shippingCost), 'text-muted-foreground')}
-      {row('= Profit (GST se pehle)', inr(p.profitBeforeGst), 'border-t pt-1 font-medium')}
+      {hasCost && row('= Profit (GST se pehle)', inr(p.profitBeforeGst), 'border-t pt-1 font-medium')}
       {row('− GST', inr(p.gst), 'text-muted-foreground')}
-      <div className={`mt-1 flex items-center justify-between rounded-md border px-2 py-1.5 text-sm font-bold ${profitTone(p)}`}>
-        <span>Net profit</span><span className="tabular-nums">{inr(p.profit)}</span>
-      </div>
+      {hasCost ? (
+        <div className={`mt-1 flex items-center justify-between rounded-md border px-2 py-1.5 text-sm font-bold ${profitTone(p)}`}>
+          <span>Net profit</span><span className="tabular-nums">{inr(p.profit)}</span>
+        </div>
+      ) : (
+        <p className="border-t pt-1 text-[11px] text-muted-foreground">Cost price daalte hi net profit yahan dikhega</p>
+      )}
     </div>
   );
 }
@@ -249,7 +253,8 @@ export function SupplierOrderControl({ order, onSaved }: { order: SupplierUiOrde
     }
   };
 
-  const livePreview = computeSupplierProfit(order, costPrice.trim() === '' ? null : Number(costPrice));
+  const hasCost = costPrice.trim() !== '' && Number.isFinite(Number(costPrice));
+  const livePreview = computeSupplierProfit(order, hasCost ? Number(costPrice) : 0);
   const supDays = sup ? daysBetween(parseDateOnly(sup.ordered_on)) : 0;
 
   return (
@@ -354,7 +359,7 @@ export function SupplierOrderControl({ order, onSaved }: { order: SupplierUiOrde
               Cost price ₹ (supplier ko diya, is order ka total)
               <Input type="number" inputMode="decimal" min="0" step="0.01" value={costPrice} onChange={(e) => setCostPrice(e.target.value)} placeholder="jaise 850" className="mt-1" />
             </label>
-            {livePreview && <ProfitBreakdown p={livePreview} />}
+            {livePreview && <ProfitBreakdown p={livePreview} hasCost={hasCost} />}
             <label className="text-xs font-medium text-muted-foreground">
               Note (optional)
               <Input value={note} onChange={(e) => setNote(e.target.value)} placeholder="jaise advance diya, 2 din me dispatch" className="mt-1" />
