@@ -29,6 +29,7 @@ import { fetchApprovedReviewsForSchema, fetchFeedBrand } from '@/lib/product-sch
 import { getBlurPreviews } from '@/lib/blur-preview';
 import { getGalleryOverlaySettingsServer } from '@/lib/gallery-overlay-settings';
 import ProductDetail from './product-detail';
+import { getServerSupabase } from '@/lib/supabase-server';
 import ProductInternalLinks from '@/components/product/product-internal-links';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.sutisaree.com';
@@ -95,6 +96,10 @@ export async function buildProductMetadata(slug: string): Promise<Metadata> {
   }
 
   const { product, variant } = resolved;
+  // Admin (Master) se bheja hua SEO title/description. Khali ho to neeche wala purana tareeka.
+  const { data: seo } = variant
+    ? { data: null }
+    : await getServerSupabase().from('products').select('meta_title, meta_description').eq('id', product.id).maybeSingle();
   // BUG FIX: this used to just append " - {colour}" onto product.name,
   // which duplicates the colour when it's already baked into the base
   // name (e.g. "Maroon Handloom Rayon Kurti with Palazzo - Steel Blue" --
@@ -123,7 +128,7 @@ export async function buildProductMetadata(slug: string): Promise<Metadata> {
     : null;
 
   const title =
-    variant?.meta_title || variantSeoFallback?.metaTitle || `${tidyProductName(displayName)} | Sutisaree`;
+    variant?.meta_title || variantSeoFallback?.metaTitle || seo?.meta_title || `${tidyProductName(displayName)} | Sutisaree`;
   // Base-product description: keep the product's own text, but cut it to a search-snippet length so
   // Google does not truncate it mid-sentence. Very short / empty descriptions get a clear, price-led
   // fallback (price, fabric, free delivery, easy returns) that gives shoppers a reason to click.
@@ -137,7 +142,7 @@ export async function buildProductMetadata(slug: string): Promise<Metadata> {
             product.origin || 'India'
           }. Free delivery across India and easy returns – Sutisaree.`,
         );
-  const description = variant?.meta_description || variantSeoFallback?.metaDescription || baseDescription;
+  const description = variant?.meta_description || variantSeoFallback?.metaDescription || seo?.meta_description || baseDescription;
   // Colour variants (/product/<variant-slug>/) stay reachable for shoppers, but the OLD
   // WooCommerce site had ONE indexed URL per product (variations never had their own page,
   // and were never in the sitemap). So a variant's canonical points to its PARENT product.
