@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { getServerSupabase } from '@/lib/supabase-server';
 import { mapRowToProduct } from '@/lib/products-api-server';
+import { getVariantDisplayName } from '@/lib/variant-display-name';
 import type { Product } from '@/lib/types';
 
 // Resolves a Google Merchant Center feed item id (<g:id> from /api/merchant-feed)
@@ -62,6 +63,7 @@ export async function GET(_req: Request, { params }: { params: { id: string } })
     const product: Product = {
       ...base,
       slug: v.slug,
+      name: getVariantDisplayName(base.name, base.colors?.[0], v.color),
       price,
       images: v.images?.length ? v.images : base.images,
       video_url: v.video || base.video_url,
